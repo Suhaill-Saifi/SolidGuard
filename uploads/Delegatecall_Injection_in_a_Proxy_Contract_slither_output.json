@@ -1,0 +1,541 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "fallback",
+            "source_mapping": {
+              "start": 228,
+              "length": 150,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                11,
+                12,
+                13,
+                14
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Proxy",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 323,
+                  "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "fallback()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "(success,None) = implementation.delegatecall(msg.data)",
+            "source_mapping": {
+              "start": 266,
+              "length": 56,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                12
+              ],
+              "starting_column": 9,
+              "ending_column": 65
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "fallback",
+                "source_mapping": {
+                  "start": 228,
+                  "length": 150,
+                  "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Proxy",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "fallback()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Proxy.fallback() (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#11-14) uses delegatecall to a input-controlled function id\n\t- (success,None) = implementation.delegatecall(msg.data) (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#12)\n",
+        "markdown": "[Proxy.fallback()](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L11-L14) uses delegatecall to a input-controlled function id\n\t- [(success,None) = implementation.delegatecall(msg.data)](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L12)\n",
+        "first_markdown_element": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L11-L14",
+        "id": "8a4526a85c3a20269978e9398694c73d67dbc98ec2a1239424d97bc7c631af84",
+        "check": "controlled-delegatecall",
+        "impact": "High",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_implementation",
+            "source_mapping": {
+              "start": 141,
+              "length": 23,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                7
+              ],
+              "starting_column": 32,
+              "ending_column": 55
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "setImplementation",
+                "source_mapping": {
+                  "start": 114,
+                  "length": 108,
+                  "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Proxy",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "setImplementation(address)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "implementation = _implementation",
+            "source_mapping": {
+              "start": 183,
+              "length": 32,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                8
+              ],
+              "starting_column": 9,
+              "ending_column": 41
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "setImplementation",
+                "source_mapping": {
+                  "start": 114,
+                  "length": 108,
+                  "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Proxy",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "setImplementation(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Proxy.setImplementation(address)._implementation (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#7) lacks a zero-check on :\n\t\t- implementation = _implementation (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#8)\n",
+        "markdown": "[Proxy.setImplementation(address)._implementation](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L7) lacks a zero-check on :\n\t\t- [implementation = _implementation](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L8)\n",
+        "first_markdown_element": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L7",
+        "id": "ca1e6714df0a373a98f1d80e125a631cee9e2f6455e28e7e1d4dcf1a79eea104",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L2)\n",
+        "first_markdown_element": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L2",
+        "id": "7794cc6750b6fa8c6727b6a5fe28ab70b0faa41282a81b34b62b283b4a6cafde",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "fallback",
+            "source_mapping": {
+              "start": 228,
+              "length": 150,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                11,
+                12,
+                13,
+                14
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Proxy",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 323,
+                  "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "fallback()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "(success,None) = implementation.delegatecall(msg.data)",
+            "source_mapping": {
+              "start": 266,
+              "length": 56,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                12
+              ],
+              "starting_column": 9,
+              "ending_column": 65
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "fallback",
+                "source_mapping": {
+                  "start": 228,
+                  "length": 150,
+                  "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Proxy",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "fallback()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Low level call in Proxy.fallback() (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#11-14):\n\t- (success,None) = implementation.delegatecall(msg.data) (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#12)\n",
+        "markdown": "Low level call in [Proxy.fallback()](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L11-L14):\n\t- [(success,None) = implementation.delegatecall(msg.data)](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L12)\n",
+        "first_markdown_element": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L11-L14",
+        "id": "3796fbf4f97d715e68078d2760535df71a25e090d26bc8da7d7cd3c89b716f15",
+        "check": "low-level-calls",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_implementation",
+            "source_mapping": {
+              "start": 141,
+              "length": 23,
+              "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                7
+              ],
+              "starting_column": 32,
+              "ending_column": 55
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "setImplementation",
+                "source_mapping": {
+                  "start": 114,
+                  "length": 108,
+                  "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Proxy",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "filename_short": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "setImplementation(address)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter Proxy.setImplementation(address)._implementation (uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#7) is not in mixedCase\n",
+        "markdown": "Parameter [Proxy.setImplementation(address)._implementation](uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L7) is not in mixedCase\n",
+        "first_markdown_element": "uploads/Delegatecall_Injection_in_a_Proxy_Contract.sol#L7",
+        "id": "d73ad06a16c98a1157a8160f81a2d484e7506ced9d03fb9ce6ee293744ab744f",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High"
+      }
+    ]
+  }
+}

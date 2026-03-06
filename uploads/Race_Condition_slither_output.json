@@ -1,0 +1,415 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdraw",
+            "source_mapping": {
+              "start": 223,
+              "length": 270,
+              "filename_relative": "uploads/Race_Condition.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+              "filename_short": "uploads/Race_Condition.sol",
+              "is_dependency": false,
+              "lines": [
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "RaceCondition",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 438,
+                  "filename_relative": "uploads/Race_Condition.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                  "filename_short": "uploads/Race_Condition.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "withdraw(uint256)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "(success,None) = msg.sender.call{value: amount}()",
+            "source_mapping": {
+              "start": 321,
+              "length": 53,
+              "filename_relative": "uploads/Race_Condition.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+              "filename_short": "uploads/Race_Condition.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 13,
+              "ending_column": 66
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdraw",
+                "source_mapping": {
+                  "start": 223,
+                  "length": 270,
+                  "filename_relative": "uploads/Race_Condition.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                  "filename_short": "uploads/Race_Condition.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "RaceCondition",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 438,
+                      "filename_relative": "uploads/Race_Condition.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                      "filename_short": "uploads/Race_Condition.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "withdraw(uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "underlying_type": "external_calls"
+            }
+          },
+          {
+            "type": "node",
+            "name": "balances[msg.sender] -= amount",
+            "source_mapping": {
+              "start": 418,
+              "length": 30,
+              "filename_relative": "uploads/Race_Condition.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+              "filename_short": "uploads/Race_Condition.sol",
+              "is_dependency": false,
+              "lines": [
+                15
+              ],
+              "starting_column": 13,
+              "ending_column": 43
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdraw",
+                "source_mapping": {
+                  "start": 223,
+                  "length": 270,
+                  "filename_relative": "uploads/Race_Condition.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                  "filename_short": "uploads/Race_Condition.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "RaceCondition",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 438,
+                      "filename_relative": "uploads/Race_Condition.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                      "filename_short": "uploads/Race_Condition.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "withdraw(uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "underlying_type": "variables_written",
+              "variable_name": "balances"
+            }
+          }
+        ],
+        "description": "Reentrancy in RaceCondition.withdraw(uint256) (uploads/Race_Condition.sol#11-17):\n\tExternal calls:\n\t- (success,None) = msg.sender.call{value: amount}() (uploads/Race_Condition.sol#13)\n\tState variables written after the call(s):\n\t- balances[msg.sender] -= amount (uploads/Race_Condition.sol#15)\n\tRaceCondition.balances (uploads/Race_Condition.sol#5) can be used in cross function reentrancies:\n\t- RaceCondition.balances (uploads/Race_Condition.sol#5)\n\t- RaceCondition.deposit() (uploads/Race_Condition.sol#7-9)\n\t- RaceCondition.withdraw(uint256) (uploads/Race_Condition.sol#11-17)\n",
+        "markdown": "Reentrancy in [RaceCondition.withdraw(uint256)](uploads/Race_Condition.sol#L11-L17):\n\tExternal calls:\n\t- [(success,None) = msg.sender.call{value: amount}()](uploads/Race_Condition.sol#L13)\n\tState variables written after the call(s):\n\t- [balances[msg.sender] -= amount](uploads/Race_Condition.sol#L15)\n\t[RaceCondition.balances](uploads/Race_Condition.sol#L5) can be used in cross function reentrancies:\n\t- [RaceCondition.balances](uploads/Race_Condition.sol#L5)\n\t- [RaceCondition.deposit()](uploads/Race_Condition.sol#L7-L9)\n\t- [RaceCondition.withdraw(uint256)](uploads/Race_Condition.sol#L11-L17)\n",
+        "first_markdown_element": "uploads/Race_Condition.sol#L11-L17",
+        "id": "c0679ba2b5aff9207dae35312bd9476fc96a3da86c20e8b88615f1510ddf103d",
+        "check": "reentrancy-eth",
+        "impact": "High",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "uploads/Race_Condition.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+              "filename_short": "uploads/Race_Condition.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (uploads/Race_Condition.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](uploads/Race_Condition.sol#L2)\n",
+        "first_markdown_element": "uploads/Race_Condition.sol#L2",
+        "id": "4b006b5c5f4f9b68e23dc588cfa925fae70ec749a7d5b84b68948966b01edb8f",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdraw",
+            "source_mapping": {
+              "start": 223,
+              "length": 270,
+              "filename_relative": "uploads/Race_Condition.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+              "filename_short": "uploads/Race_Condition.sol",
+              "is_dependency": false,
+              "lines": [
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "RaceCondition",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 438,
+                  "filename_relative": "uploads/Race_Condition.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                  "filename_short": "uploads/Race_Condition.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "withdraw(uint256)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "(success,None) = msg.sender.call{value: amount}()",
+            "source_mapping": {
+              "start": 321,
+              "length": 53,
+              "filename_relative": "uploads/Race_Condition.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+              "filename_short": "uploads/Race_Condition.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 13,
+              "ending_column": 66
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdraw",
+                "source_mapping": {
+                  "start": 223,
+                  "length": 270,
+                  "filename_relative": "uploads/Race_Condition.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                  "filename_short": "uploads/Race_Condition.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "RaceCondition",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 438,
+                      "filename_relative": "uploads/Race_Condition.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Race_Condition.sol",
+                      "filename_short": "uploads/Race_Condition.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "withdraw(uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Low level call in RaceCondition.withdraw(uint256) (uploads/Race_Condition.sol#11-17):\n\t- (success,None) = msg.sender.call{value: amount}() (uploads/Race_Condition.sol#13)\n",
+        "markdown": "Low level call in [RaceCondition.withdraw(uint256)](uploads/Race_Condition.sol#L11-L17):\n\t- [(success,None) = msg.sender.call{value: amount}()](uploads/Race_Condition.sol#L13)\n",
+        "first_markdown_element": "uploads/Race_Condition.sol#L11-L17",
+        "id": "ba9442e364d6dd5afc2cd8e02d5f1cd3099ef71fd5bab357752c2ffc969fc6e4",
+        "check": "low-level-calls",
+        "impact": "Informational",
+        "confidence": "High"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Solidity Vulnerability Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .vuln-card {
+            border: 1px solid #ddd;
+            margin: 10px 0;
+            padding: 10px;
+        }
+
+        .vuln-card h4 {
+            margin-bottom: 10px;
+        }
+
+        .vuln-card p {
+            margin: 5px 0;
+        }
+
+        .summary-container {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+        }
+
+        .summary-container div {
+            padding: 5px;
+            background-color: #f4f4f4;
+            border-radius: 5px;
+            margin: 5px;
+        }
+
+        .empty {
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <h1>Solidity Vulnerability Report for {{ filename }}</h1>
+
+    <!-- Vulnerability Summary -->
+    <div class="summary-container">
+        {% if vulns %}
+            <div><strong>High:</strong> {{ vulns | selectattr('severity', 'equalto', 'high') | list | length }}</div>
+            <div><strong>Medium:</strong> {{ vulns | selectattr('severity', 'equalto', 'medium') | list | length }}</div>
+            <div><strong>Low:</strong> {{ vulns | selectattr('severity', 'equalto', 'low') | list | length }}</div>
+            <div><strong>Info:</strong> {{ vulns | selectattr('severity', 'equalto', 'info') | list | length }}</div>
+        {% else %}
+            <div class="empty">No vulnerabilities detected.</div>
+        {% endif %}
+    </div>
+
+    <!-- Vulnerability Details -->
+    {% for vuln in vulns %}
+        <div class="vuln-card {{ vuln.severity | lower }}">
+            <h4>{{ vuln.check | title }}</h4>
+            <p><strong>Impact:</strong> {{ vuln.impact }}</p>
+            <p><strong>Confidence:</strong> {{ vuln.confidence }}</p>
+            <p><strong>Description:</strong> {{ vuln.description }}</p>
+            <p><strong>Location:</strong> {{ vuln.filename }} (lines {{ vuln.lines | join(', ') }})</p>
+            <p><strong>Recommendation:</strong> {{ vuln.recommendation }}</p>
+            {% if vuln.reference %}
+                <p><a href="{{ vuln.reference }}" target="_blank">View Best Practices</a></p>
+            {% endif %}
+        </div>
+    {% endfor %}
+</body>
+</html>

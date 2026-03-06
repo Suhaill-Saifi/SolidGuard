@@ -1,0 +1,459 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdrawAll",
+            "source_mapping": {
+              "start": 278,
+              "length": 266,
+              "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_relative": "uploads/DOS.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_short": "uploads/DOS.sol",
+              "is_dependency": false,
+              "lines": [
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "DOS",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 489,
+                  "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_relative": "uploads/DOS.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_short": "uploads/DOS.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "withdrawAll()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(users[i]).transfer(balances[users[i]])",
+            "source_mapping": {
+              "start": 445,
+              "length": 46,
+              "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_relative": "uploads/DOS.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_short": "uploads/DOS.sol",
+              "is_dependency": false,
+              "lines": [
+                17
+              ],
+              "starting_column": 13,
+              "ending_column": 59
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdrawAll",
+                "source_mapping": {
+                  "start": 278,
+                  "length": 266,
+                  "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_relative": "uploads/DOS.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_short": "uploads/DOS.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DOS",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 489,
+                      "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                      "filename_relative": "uploads/DOS.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                      "filename_short": "uploads/DOS.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "withdrawAll()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "DOS.withdrawAll() (uploads/DOS.sol#13-20) has external calls inside a loop: address(users[i]).transfer(balances[users[i]]) (uploads/DOS.sol#17)\n",
+        "markdown": "[DOS.withdrawAll()](uploads/DOS.sol#L13-L20) has external calls inside a loop: [address(users[i]).transfer(balances[users[i]])](uploads/DOS.sol#L17)\n",
+        "first_markdown_element": "uploads/DOS.sol#L13-L20",
+        "id": "89a17dfc6bab9e38bb08540cbb9fe2fcf90e8ec759d118783d319bb9ec270181",
+        "check": "calls-loop",
+        "impact": "Low",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_relative": "uploads/DOS.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_short": "uploads/DOS.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Pragma version^0.8.0 (uploads/DOS.sol#2) necessitates a version too recent to be trusted. Consider deploying with 0.6.12/0.7.6\n",
+        "markdown": "Pragma version[^0.8.0](uploads/DOS.sol#L2) necessitates a version too recent to be trusted. Consider deploying with 0.6.12/0.7.6\n",
+        "first_markdown_element": "uploads/DOS.sol#L2",
+        "id": "f8c68c857212e4375af168771259dfa59c8eb875141667d84fd6a2c7768b81f8",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [],
+        "description": "solc-0.8.30 is not recommended for deployment\n",
+        "markdown": "solc-0.8.30 is not recommended for deployment\n",
+        "first_markdown_element": "",
+        "id": "cfe307ed26912e96f93247951842561e5bebf20306ac62e94fed9ce568ee615c",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "withdrawAll",
+            "source_mapping": {
+              "start": 278,
+              "length": 266,
+              "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_relative": "uploads/DOS.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_short": "uploads/DOS.sol",
+              "is_dependency": false,
+              "lines": [
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "DOS",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 489,
+                  "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_relative": "uploads/DOS.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_short": "uploads/DOS.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "withdrawAll()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(users[i]).transfer(balances[users[i]])",
+            "source_mapping": {
+              "start": 445,
+              "length": 46,
+              "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_relative": "uploads/DOS.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_short": "uploads/DOS.sol",
+              "is_dependency": false,
+              "lines": [
+                17
+              ],
+              "starting_column": 13,
+              "ending_column": 59
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdrawAll",
+                "source_mapping": {
+                  "start": 278,
+                  "length": 266,
+                  "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_relative": "uploads/DOS.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_short": "uploads/DOS.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DOS",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 489,
+                      "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                      "filename_relative": "uploads/DOS.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                      "filename_short": "uploads/DOS.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "withdrawAll()"
+                }
+              }
+            },
+            "additional_fields": {
+              "underlying_type": "external_calls"
+            }
+          },
+          {
+            "type": "node",
+            "name": "balances[users[i]] = 0",
+            "source_mapping": {
+              "start": 505,
+              "length": 22,
+              "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_relative": "uploads/DOS.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+              "filename_short": "uploads/DOS.sol",
+              "is_dependency": false,
+              "lines": [
+                18
+              ],
+              "starting_column": 13,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "withdrawAll",
+                "source_mapping": {
+                  "start": 278,
+                  "length": 266,
+                  "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_relative": "uploads/DOS.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                  "filename_short": "uploads/DOS.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DOS",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 489,
+                      "filename_used": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                      "filename_relative": "uploads/DOS.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/DOS.sol",
+                      "filename_short": "uploads/DOS.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "withdrawAll()"
+                }
+              }
+            },
+            "additional_fields": {
+              "underlying_type": "variables_written",
+              "variable_name": "balances"
+            }
+          }
+        ],
+        "description": "Reentrancy in DOS.withdrawAll() (uploads/DOS.sol#13-20):\n\tExternal calls:\n\t- address(users[i]).transfer(balances[users[i]]) (uploads/DOS.sol#17)\n\tState variables written after the call(s):\n\t- balances[users[i]] = 0 (uploads/DOS.sol#18)\n",
+        "markdown": "Reentrancy in [DOS.withdrawAll()](uploads/DOS.sol#L13-L20):\n\tExternal calls:\n\t- [address(users[i]).transfer(balances[users[i]])](uploads/DOS.sol#L17)\n\tState variables written after the call(s):\n\t- [balances[users[i]] = 0](uploads/DOS.sol#L18)\n",
+        "first_markdown_element": "uploads/DOS.sol#L13-L20",
+        "id": "7905663753adbee157b9ef3e8af015a5edc8c670243e083950e6f50a0e0c54a1",
+        "check": "reentrancy-unlimited-gas",
+        "impact": "Informational",
+        "confidence": "Medium"
+      }
+    ]
+  }
+}

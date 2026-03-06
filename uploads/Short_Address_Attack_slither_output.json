@@ -1,0 +1,123 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "contract",
+            "name": "Token",
+            "source_mapping": {
+              "start": 57,
+              "length": 167,
+              "filename_relative": "uploads/Short_Address_Attack.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Short_Address_Attack.sol",
+              "filename_short": "uploads/Short_Address_Attack.sol",
+              "is_dependency": false,
+              "lines": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "starting_column": 1,
+              "ending_column": 2
+            }
+          },
+          {
+            "type": "function",
+            "name": "approve",
+            "source_mapping": {
+              "start": 125,
+              "length": 97,
+              "filename_relative": "uploads/Short_Address_Attack.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Short_Address_Attack.sol",
+              "filename_short": "uploads/Short_Address_Attack.sol",
+              "is_dependency": false,
+              "lines": [
+                7,
+                8,
+                9
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Token",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 167,
+                  "filename_relative": "uploads/Short_Address_Attack.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Short_Address_Attack.sol",
+                  "filename_short": "uploads/Short_Address_Attack.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "approve(address,uint256)"
+            }
+          }
+        ],
+        "description": "Token (uploads/Short_Address_Attack.sol#4-10) has incorrect ERC20 function interface:Token.approve(address,uint256) (uploads/Short_Address_Attack.sol#7-9)\n",
+        "markdown": "[Token](uploads/Short_Address_Attack.sol#L4-L10) has incorrect ERC20 function interface:[Token.approve(address,uint256)](uploads/Short_Address_Attack.sol#L7-L9)\n",
+        "first_markdown_element": "uploads/Short_Address_Attack.sol#L4-L10",
+        "id": "0fced3029cf59cf348a6b79c58dbb032d837fdd5a5f355600edebda1878e9e2e",
+        "check": "erc20-interface",
+        "impact": "Medium",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "uploads/Short_Address_Attack.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Short_Address_Attack.sol",
+              "filename_short": "uploads/Short_Address_Attack.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (uploads/Short_Address_Attack.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](uploads/Short_Address_Attack.sol#L2)\n",
+        "first_markdown_element": "uploads/Short_Address_Attack.sol#L2",
+        "id": "2f2ba90064418207c5891f034ef221d8a90461b0e647f8dbad601b7f5fb2ad39",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      }
+    ]
+  }
+}

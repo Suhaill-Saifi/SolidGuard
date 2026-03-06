@@ -1,0 +1,214 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "newData",
+            "source_mapping": {
+              "start": 199,
+              "length": 19,
+              "filename_relative": "uploads/Uninitialized_Storage.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Uninitialized_Storage.sol",
+              "filename_short": "uploads/Uninitialized_Storage.sol",
+              "is_dependency": false,
+              "lines": [
+                12
+              ],
+              "starting_column": 9,
+              "ending_column": 28
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "store",
+                "source_mapping": {
+                  "start": 154,
+                  "length": 131,
+                  "filename_relative": "uploads/Uninitialized_Storage.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Uninitialized_Storage.sol",
+                  "filename_short": "uploads/Uninitialized_Storage.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DataStorage",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 230,
+                      "filename_relative": "uploads/Uninitialized_Storage.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Uninitialized_Storage.sol",
+                      "filename_short": "uploads/Uninitialized_Storage.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "store(uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "DataStorage.store(uint256).newData (uploads/Uninitialized_Storage.sol#12) is a local variable never initialized\n",
+        "markdown": "[DataStorage.store(uint256).newData](uploads/Uninitialized_Storage.sol#L12) is a local variable never initialized\n",
+        "first_markdown_element": "uploads/Uninitialized_Storage.sol#L12",
+        "id": "fe9e9dde191574f8fa31bc4330f9878b245e58d6a0b10100e70802072e0d5760",
+        "check": "uninitialized-local",
+        "impact": "Medium",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "uploads/Uninitialized_Storage.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Uninitialized_Storage.sol",
+              "filename_short": "uploads/Uninitialized_Storage.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (uploads/Uninitialized_Storage.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](uploads/Uninitialized_Storage.sol#L2)\n",
+        "first_markdown_element": "uploads/Uninitialized_Storage.sol#L2",
+        "id": "52e207af9c7b7033ad385bfc0ce5a07f52953e22817096dfa25d23476061ce03",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "_value",
+            "source_mapping": {
+              "start": 169,
+              "length": 11,
+              "filename_relative": "uploads/Uninitialized_Storage.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Uninitialized_Storage.sol",
+              "filename_short": "uploads/Uninitialized_Storage.sol",
+              "is_dependency": false,
+              "lines": [
+                11
+              ],
+              "starting_column": 20,
+              "ending_column": 31
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "store",
+                "source_mapping": {
+                  "start": 154,
+                  "length": 131,
+                  "filename_relative": "uploads/Uninitialized_Storage.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Uninitialized_Storage.sol",
+                  "filename_short": "uploads/Uninitialized_Storage.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DataStorage",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 230,
+                      "filename_relative": "uploads/Uninitialized_Storage.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Uninitialized_Storage.sol",
+                      "filename_short": "uploads/Uninitialized_Storage.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "store(uint256)"
+                }
+              }
+            },
+            "additional_fields": {
+              "target": "parameter",
+              "convention": "mixedCase"
+            }
+          }
+        ],
+        "description": "Parameter DataStorage.store(uint256)._value (uploads/Uninitialized_Storage.sol#11) is not in mixedCase\n",
+        "markdown": "Parameter [DataStorage.store(uint256)._value](uploads/Uninitialized_Storage.sol#L11) is not in mixedCase\n",
+        "first_markdown_element": "uploads/Uninitialized_Storage.sol#L11",
+        "id": "908c6910bc23f6489deccd200504cf4126578e65b0cfc620792419db3891465e",
+        "check": "naming-convention",
+        "impact": "Informational",
+        "confidence": "High"
+      }
+    ]
+  }
+}

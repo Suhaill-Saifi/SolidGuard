@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Solidity Vulnerability Report</title>
+
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+
+    <!-- Highlight.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <script>
+      hljs.highlightAll();
+    </script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/summary.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/filter.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/fix.js') }}"></script>
+
+    <!-- Custom CSS -->
+    <link
+      href="{{ url_for('static', filename='css/style.css') }}"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container-fluid">
+      <div class="title pl-3 pt-3">🧾 Analyzed File: {{ filename }}</div>
+      <input
+        type="text"
+        id="vulnFilter"
+        placeholder="🔍 Search by severity, name or file..."
+        style="width: 100%; padding: 10px; margin-bottom: 20px"
+      />
+      {% if vuln %} {% if vuln.code_snippet %}
+      <pre><code class="language-solidity" data-line-start="{{ vuln.code_start_line }}">{{ vuln.code_snippet }}</code></pre>
+
+      <button
+        class="fix-button"
+        data-snippet="{{ vuln.code_snippet | escape }}"
+        data-vuln="{{ vuln.check }}"
+      >
+        💡 Get Fix Suggestion
+      </button>
+      <pre class="fix-result"></pre>
+      {% endif %} {% endif %}
+      <form id="pdfForm">
+        <input type="hidden" name="data" />
+        <!-- <button type="submit">📄 Download PDF Report</button> -->
+      </form>
+      <!-- <script>
+        document.getElementById("pdfForm").addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const res = await fetch("/download_pdf", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              vulns: {{ vulns | tojson }},
+              filename: "{{ filename }}"
+            })
+          });
+          const blob = await res.blob();
+          const link = document.createElement("a");
+          link.href = URL.createObjectURL(blob);
+          link.download = "report.pdf";
+          link.click();
+        });
+      </script> -->
+      <!-- Horizontal Summary -->
+      <div class="d-flex justify-content-start gap-4 mb-3 summary-container">
+        {% if severity_counter %}
+        <div><strong>High:</strong> {{ severity_counter['high'] }}</div>
+        <div><strong>Medium:</strong> {{ severity_counter['medium'] }}</div>
+        <div><strong>Low:</strong> {{ severity_counter['low'] }}</div>
+        <div><strong>Info:</strong> {{ severity_counter['info'] }}</div>
+        {% else %}
+        <div class="empty">No vulnerabilities detected.</div>
+        {% endif %}
+      </div>
+
+      <!-- Vulnerability + JSON Output -->
+      <div class="container-flex">
+        <!-- Vulnerability Findings -->
+        <div class="box">
+          <div class="title">🔍 Vulnerability Findings</div>
+          {% if vulns %} {% for vuln in vulns %}
+          <div class="vuln-card {{ vuln.severity | lower }}">
+            <h4>{{ vuln.check | title }}</h4>
+            <p><strong>Impact:</strong> {{ vuln.impact }}</p>
+            <p><strong>Confidence:</strong> {{ vuln.confidence }}</p>
+            <p><strong>Description:</strong> {{ vuln.description }}</p>
+            <p>
+              <strong>Location:</strong> {{ vuln.filename }} {% if vuln.lines %}
+              (lines {{ vuln.lines | join(', ') }}) {% endif %}
+            </p>
+            <p><strong>Recommendation:</strong> {{ vuln.recommendation }}</p>
+            <!-- <p><a href="{{ vuln.reference }}" target="_blank">View Best Practices</a></p> -->
+            {% if vuln.reference and vuln.reference != "#" %}
+            <p>
+              <a href="{{ vuln.reference }}" target="_blank"
+                >View Best Practices</a
+              >
+            </p>
+            {% else %}
+            <p><em>No best practices available.</em></p>
+            {% endif %} {% if vuln.code_snippet %}
+            <pre><code class="language-solidity" data-line-start="{{ vuln.code_start_line }}">{{ vuln.code_snippet }}</code></pre>
+            <button
+              class="fix-button"
+              data-snippet="{{ vuln.code_snippet | escape }}"
+              data-vuln="{{ vuln.check }}"
+            >
+              💡 Get Fix Suggestion
+            </button>
+            <pre class="fix-result"></pre>
+            {% endif %}
+          </div>
+          {% endfor %} {% else %}
+          <p>No vulnerabilities found or unable to parse results.</p>
+          {% endif %}
+        </div>
+
+        <!-- Raw JSON Output -->
+        <div class="box">
+          <div class="title">🧪 Full Slither JSON Output</div>
+          <pre>{{ result | tojson(indent=2) }}</pre>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 800px;
+    margin-top: 50px;
+}
+
+h1 {
+    color: #343a40;
+}
+body {
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+  background-color: #f7f8fa;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.box {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.vuln-card {
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  border-left: 5px solid;
+}
+
+.info { background-color: #f0f0f0; border-color: #999; }
+.low { background-color: #fffbe6; border-color: #facc15; }
+.medium { background-color: #fff3cd; border-color: #f59e0b; }
+.high, .critical { background-color: #fdecea; border-color: #dc2626; }
+
+pre {
+  background: #f4f4f4;
+  padding: 1rem;
+  overflow-x: auto;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container-flex {
+  display: flex;
+  flex-wrap: wrap;
+  height: 100vh;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.box {
+  flex: 1 1 48%;
+  margin: 1%;
+  padding: 20px;
+  overflow-y: auto;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.vuln-card {
+  background: #fff;
+  border-left: 5px solid #007bff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.vuln-card.high {
+  border-color: #dc3545;
+}
+
+.vuln-card.medium {
+  border-color: #ffc107;
+}
+
+.vuln-card.info {
+  border-color: #17a2b8;
+}
+
+pre {
+  background-color: #f4f4f4;
+  padding: 10px;
+  overflow-x: auto;
+  border-radius: 5px;
+}
+
+@media screen and (max-width: 768px) {
+  .container-flex {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .box {
+    flex: 1 1 100%;
+    margin: 10px 0;
+  }
+}
+/* Container for the summary */
+.summary-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px; /* Add some space below the search bar */
+    max-width: 90%;
+    margin-left: 5%; /* Center the container horizontally */
+}
+
+/* Style each severity label and count */
+.summary-container div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Style for each individual severity label and count */
+.summary-container div strong {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* Style for each individual count */
+.summary-container div span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Add some style for when it's empty (no data) */
+.summary-container .empty {
+    color: #888;
+    font-style: italic;
+}

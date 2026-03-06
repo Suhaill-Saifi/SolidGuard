@@ -1,0 +1,178 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "pickWinner",
+            "source_mapping": {
+              "start": 253,
+              "length": 218,
+              "filename_relative": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "filename_short": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Lottery",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 416,
+                  "filename_relative": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                  "filename_short": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "pickWinner()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "index = uint256(keccak256(bytes)(abi.encodePacked(block.difficulty,block.timestamp,players))) % players.length",
+            "source_mapping": {
+              "start": 292,
+              "length": 107,
+              "filename_relative": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "filename_short": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 9,
+              "ending_column": 116
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "pickWinner",
+                "source_mapping": {
+                  "start": 253,
+                  "length": 218,
+                  "filename_relative": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                  "filename_short": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Lottery",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 416,
+                      "filename_relative": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                      "filename_short": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "pickWinner()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Lottery.pickWinner() (uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#12-15) uses a weak PRNG: \"index = uint256(keccak256(bytes)(abi.encodePacked(block.difficulty,block.timestamp,players))) % players.length (uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#13)\" \n",
+        "markdown": "[Lottery.pickWinner()](uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#L12-L15) uses a weak PRNG: \"[index = uint256(keccak256(bytes)(abi.encodePacked(block.difficulty,block.timestamp,players))) % players.length](uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#L13)\" \n",
+        "first_markdown_element": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#L12-L15",
+        "id": "4d701d8f8663e44baeff4e932e07157ecb1cf7d332c2e5173aa9352ee0d4b40f",
+        "check": "weak-prng",
+        "impact": "High",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "filename_short": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#L2)\n",
+        "first_markdown_element": "uploads/Transaction_Ordering_Dependence_in_a_Lottery_Contract.sol#L2",
+        "id": "2e183aa33fd3db7fe19f89caf72df608eaf3945ea0b55d60ef742d94ddd4b169",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      }
+    ]
+  }
+}

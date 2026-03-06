@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PDF Report</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; }
+        h1 { color: #333; }
+        .vuln-card { border: 1px solid #ccc; padding: 10px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Solidity Vulnerability Report</h1>
+    <h3>File: {{ filename }}</h3>
+
+    {% for vuln in vulns %}
+        <div class="vuln-card">
+            <h4>{{ vuln.check | title }}</h4>
+            <p><strong>Impact:</strong> {{ vuln.impact }}</p>
+            <p><strong>Confidence:</strong> {{ vuln.confidence }}</p>
+            <p><strong>Description:</strong> {{ vuln.description }}</p>
+            <p><strong>Location:</strong> {{ vuln.filename }} (lines {{ vuln.lines | join(', ') }})</p>
+            <p><strong>Recommendation:</strong> {{ vuln.recommendation }}</p>
+        </div>
+    {% endfor %}
+</body>
+</html>

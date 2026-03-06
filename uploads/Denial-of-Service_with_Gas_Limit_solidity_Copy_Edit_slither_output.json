@@ -1,0 +1,409 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "rewardAll",
+            "source_mapping": {
+              "start": 177,
+              "length": 166,
+              "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "is_dependency": false,
+              "lines": [
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "DoS",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 323,
+                  "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "rewardAll()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(users[i]).transfer(1000000000000000000)",
+            "source_mapping": {
+              "start": 269,
+              "length": 35,
+              "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 13,
+              "ending_column": 48
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "rewardAll",
+                "source_mapping": {
+                  "start": 177,
+                  "length": 166,
+                  "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DoS",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "rewardAll()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "DoS.rewardAll() (uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#11-15) sends eth to arbitrary user\n\tDangerous calls:\n\t- address(users[i]).transfer(1000000000000000000) (uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#13)\n",
+        "markdown": "[DoS.rewardAll()](uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L11-L15) sends eth to arbitrary user\n\tDangerous calls:\n\t- [address(users[i]).transfer(1000000000000000000)](uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L13)\n",
+        "first_markdown_element": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L11-L15",
+        "id": "23d8f5f0216c0470dcadcaf2bd56a65313c305af78f9eff33dedc0969feb69c2",
+        "check": "arbitrary-send-eth",
+        "impact": "High",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "rewardAll",
+            "source_mapping": {
+              "start": 177,
+              "length": 166,
+              "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "is_dependency": false,
+              "lines": [
+                11,
+                12,
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "DoS",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 323,
+                  "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "rewardAll()"
+            }
+          },
+          {
+            "type": "node",
+            "name": "address(users[i]).transfer(1000000000000000000)",
+            "source_mapping": {
+              "start": 269,
+              "length": 35,
+              "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 13,
+              "ending_column": 48
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "rewardAll",
+                "source_mapping": {
+                  "start": 177,
+                  "length": 166,
+                  "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DoS",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "rewardAll()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "DoS.rewardAll() (uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#11-15) has external calls inside a loop: address(users[i]).transfer(1000000000000000000) (uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#13)\n",
+        "markdown": "[DoS.rewardAll()](uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L11-L15) has external calls inside a loop: [address(users[i]).transfer(1000000000000000000)](uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L13)\n",
+        "first_markdown_element": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L11-L15",
+        "id": "3f15417452966095109d8a9e88fa019593286e22803c802de4b3a56ca1794516",
+        "check": "calls-loop",
+        "impact": "Low",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L2)\n",
+        "first_markdown_element": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L2",
+        "id": "ad64875eb068e43145b0a36398bb8d5700c2d66f4e066c2ce88f4eecdcb8542e",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "node",
+            "name": "i < users.length",
+            "source_mapping": {
+              "start": 232,
+              "length": 16,
+              "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+              "is_dependency": false,
+              "lines": [
+                12
+              ],
+              "starting_column": 26,
+              "ending_column": 42
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "rewardAll",
+                "source_mapping": {
+                  "start": 177,
+                  "length": 166,
+                  "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "DoS",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 323,
+                      "filename_relative": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "filename_short": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "rewardAll()"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Loop condition i < users.length (uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#12) should use cached array length instead of referencing `length` member of the storage array.\n ",
+        "markdown": "Loop condition [i < users.length](uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L12) should use cached array length instead of referencing `length` member of the storage array.\n ",
+        "first_markdown_element": "uploads/Denial-of-Service_with_Gas_Limit_solidity_Copy_Edit.sol#L12",
+        "id": "612e18e185871f52590b7685e162ca19fd1e7e6de33beeadc0aa5687fc5147fe",
+        "check": "cache-array-length",
+        "impact": "Optimization",
+        "confidence": "High"
+      }
+    ]
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "contract",
+            "name": "Token",
+            "source_mapping": {
+              "start": 57,
+              "length": 302,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "starting_column": 1,
+              "ending_column": 2
+            }
+          },
+          {
+            "type": "function",
+            "name": "transfer",
+            "source_mapping": {
+              "start": 125,
+              "length": 232,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Token",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 302,
+                  "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "transfer(address,uint256)"
+            }
+          }
+        ],
+        "description": "Token (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#4-12) has incorrect ERC20 function interface:Token.transfer(address,uint256) (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#7-11)\n",
+        "markdown": "[Token](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L4-L12) has incorrect ERC20 function interface:[Token.transfer(address,uint256)](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L7-L11)\n",
+        "first_markdown_element": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L4-L12",
+        "id": "d3df2e48ae6e8a1b05b275de574b480853a0839c272ce889e8a1664ae432698e",
+        "check": "erc20-interface",
+        "impact": "Medium",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "transfer",
+            "source_mapping": {
+              "start": 125,
+              "length": 232,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Token",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 302,
+                  "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "transfer(address,uint256)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.call{value: amount}()",
+            "source_mapping": {
+              "start": 298,
+              "length": 26,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                10
+              ],
+              "starting_column": 9,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 125,
+                  "length": 232,
+                  "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9,
+                    10,
+                    11
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Token",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 302,
+                      "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Token.transfer(address,uint256) (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#7-11) ignores return value by to.call{value: amount}() (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#10)\n",
+        "markdown": "[Token.transfer(address,uint256)](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L7-L11) ignores return value by [to.call{value: amount}()](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L10)\n",
+        "first_markdown_element": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L7-L11",
+        "id": "0c463949857bfffaebc60befdc79cf1e1c013118ec7a37f2543c18044b1d7db7",
+        "check": "unchecked-lowlevel",
+        "impact": "Medium",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "variable",
+            "name": "to",
+            "source_mapping": {
+              "start": 143,
+              "length": 10,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                7
+              ],
+              "starting_column": 23,
+              "ending_column": 33
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 125,
+                  "length": 232,
+                  "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9,
+                    10,
+                    11
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Token",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 302,
+                      "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.call{value: amount}()",
+            "source_mapping": {
+              "start": 298,
+              "length": 26,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                10
+              ],
+              "starting_column": 9,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 125,
+                  "length": 232,
+                  "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9,
+                    10,
+                    11
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Token",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 302,
+                      "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Token.transfer(address,uint256).to (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#7) lacks a zero-check on :\n\t\t- to.call{value: amount}() (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#10)\n",
+        "markdown": "[Token.transfer(address,uint256).to](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L7) lacks a zero-check on :\n\t\t- [to.call{value: amount}()](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L10)\n",
+        "first_markdown_element": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L7",
+        "id": "954c72ad3e00abfb561cc04bc1dad181c2b11f7e21ed5a39c1aa4dd0f4f13f14",
+        "check": "missing-zero-check",
+        "impact": "Low",
+        "confidence": "Medium"
+      },
+      {
+        "elements": [
+          {
+            "type": "pragma",
+            "name": "^0.8.0",
+            "source_mapping": {
+              "start": 32,
+              "length": 23,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                2
+              ],
+              "starting_column": 1,
+              "ending_column": 24
+            },
+            "type_specific_fields": {
+              "directive": [
+                "solidity",
+                "^",
+                "0.8",
+                ".0"
+              ]
+            }
+          }
+        ],
+        "description": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- ^0.8.0 (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#2)\n",
+        "markdown": "Version constraint ^0.8.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- FullInlinerNonExpressionSplitArgumentEvaluationOrder\n\t- MissingSideEffectsOnSelectorAccess\n\t- AbiReencodingHeadOverflowWithStaticArrayCleanup\n\t- DirtyBytesArrayToStorage\n\t- DataLocationChangeInInternalOverride\n\t- NestedCalldataArrayAbiReencodingSizeValidation\n\t- SignedImmutables\n\t- ABIDecodeTwoDimensionalArrayMemory\n\t- KeccakCaching.\nIt is used by:\n\t- [^0.8.0](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L2)\n",
+        "first_markdown_element": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L2",
+        "id": "091f761cce49ed344310a9be6cbdaefea891c816fbf96c934ddde023cd79895d",
+        "check": "solc-version",
+        "impact": "Informational",
+        "confidence": "High"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "transfer",
+            "source_mapping": {
+              "start": 125,
+              "length": 232,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "Token",
+                "source_mapping": {
+                  "start": 57,
+                  "length": 302,
+                  "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "transfer(address,uint256)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.call{value: amount}()",
+            "source_mapping": {
+              "start": 298,
+              "length": 26,
+              "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+              "is_dependency": false,
+              "lines": [
+                10
+              ],
+              "starting_column": 9,
+              "ending_column": 35
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "transfer",
+                "source_mapping": {
+                  "start": 125,
+                  "length": 232,
+                  "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    7,
+                    8,
+                    9,
+                    10,
+                    11
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "Token",
+                    "source_mapping": {
+                      "start": 57,
+                      "length": 302,
+                      "filename_relative": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_absolute": "/Users/suhailsaifi/Downloads/Final-Year-project/uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "filename_short": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        4,
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "transfer(address,uint256)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Low level call in Token.transfer(address,uint256) (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#7-11):\n\t- to.call{value: amount}() (uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#10)\n",
+        "markdown": "Low level call in [Token.transfer(address,uint256)](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L7-L11):\n\t- [to.call{value: amount}()](uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L10)\n",
+        "first_markdown_element": "uploads/Unchecked_Call_Return_Value_in_a_Token_Transfer.sol#L7-L11",
+        "id": "9eb1eb81a28e310402bb64e12b43c3ee075f6797c1127c0d4cdf57eb80c5d896",
+        "check": "low-level-calls",
+        "impact": "Informational",
+        "confidence": "High"
+      }
+    ]
+  }
+}
